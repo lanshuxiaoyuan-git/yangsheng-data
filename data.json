@@ -1,0 +1,3453 @@
+{
+  "foods": [
+    {
+      "name": "小米",
+      "category": "谷物",
+      "nature": "温",
+      "digestibility": "高",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 75,
+        "秋": 85,
+        "冬": 90
+      },
+      "notes": "适合煮粥，温和易消化，养胃佳品",
+      "iodine_level": "低"
+    },
+    {
+      "name": "燕麦片",
+      "category": "谷物",
+      "nature": "平",
+      "digestibility": "中",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 70,
+        "秋": 80,
+        "冬": 85
+      },
+      "notes": "高纤维，泡牛奶或煮粥皆可，血糖稳定",
+      "iodine_level": "低"
+    },
+    {
+      "name": "全麦面粉",
+      "category": "谷物",
+      "nature": "平",
+      "digestibility": "中",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 70,
+        "秋": 80,
+        "冬": 85
+      },
+      "notes": "全麦馒头粗粮细作，膳食纤维丰富",
+      "iodine_level": "低"
+    },
+    {
+      "name": "糙米",
+      "category": "谷物",
+      "nature": "平",
+      "digestibility": "中",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [
+        "胃弱寒"
+      ],
+      "season_score": {
+        "春": 70,
+        "夏": 75,
+        "秋": 80,
+        "冬": 75
+      },
+      "notes": "富含膳食纤维，胃弱者建议与白米混合煮",
+      "iodine_level": "低"
+    },
+    {
+      "name": "红薯",
+      "category": "谷物",
+      "nature": "平",
+      "digestibility": "高",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 60,
+        "夏": 55,
+        "秋": 90,
+        "冬": 85
+      },
+      "notes": "秋冬暖胃，蒸煮皆宜，甜糯易消化",
+      "iodine_level": "低"
+    },
+    {
+      "name": "薏米",
+      "category": "谷物",
+      "nature": "凉",
+      "digestibility": "中",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [
+        "胃弱寒"
+      ],
+      "season_score": {
+        "春": 75,
+        "夏": 90,
+        "秋": 70,
+        "冬": 60
+      },
+      "notes": "祛湿佳品，胃弱寒者建议炒薏米",
+      "iodine_level": "低"
+    },
+    {
+      "name": "红豆",
+      "category": "豆类",
+      "nature": "平",
+      "digestibility": "中",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 85,
+        "秋": 70,
+        "冬": 75
+      },
+      "notes": "利水消肿，煮粥或做红豆沙皆宜",
+      "iodine_level": "低"
+    },
+    {
+      "name": "黑米",
+      "category": "谷物",
+      "nature": "平",
+      "digestibility": "中",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 65,
+        "秋": 80,
+        "冬": 85
+      },
+      "notes": "补血养肾，与白米混合煮更易消化",
+      "iodine_level": "低"
+    },
+    {
+      "name": "南瓜",
+      "category": "蔬菜",
+      "nature": "温",
+      "digestibility": "高",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 65,
+        "夏": 70,
+        "秋": 90,
+        "冬": 85
+      },
+      "notes": "蒸食最佳，补中益气，富含β胡萝卜素",
+      "iodine_level": "低"
+    },
+    {
+      "name": "菠菜",
+      "category": "蔬菜",
+      "nature": "凉",
+      "digestibility": "中",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [
+        "胃弱寒"
+      ],
+      "season_score": {
+        "春": 90,
+        "夏": 75,
+        "秋": 70,
+        "冬": 60
+      },
+      "notes": "含铁丰富，胃弱者建议烫熟后食用",
+      "iodine_level": "低"
+    },
+    {
+      "name": "胡萝卜",
+      "category": "蔬菜",
+      "nature": "平",
+      "digestibility": "高",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 65,
+        "秋": 85,
+        "冬": 90
+      },
+      "notes": "炖煮最佳，富含胡萝卜素，养眼护肝",
+      "iodine_level": "低"
+    },
+    {
+      "name": "山药",
+      "category": "蔬菜",
+      "nature": "平",
+      "digestibility": "高",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 65,
+        "夏": 70,
+        "秋": 85,
+        "冬": 90
+      },
+      "notes": "健脾养胃，蒸食或煮粥皆宜",
+      "iodine_level": "低"
+    },
+    {
+      "name": "土豆",
+      "category": "蔬菜",
+      "nature": "平",
+      "digestibility": "高",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 65,
+        "秋": 75,
+        "冬": 85
+      },
+      "notes": "炖煮温和，淀粉易消化，适合胃弱者",
+      "iodine_level": "低"
+    },
+    {
+      "name": "莲藕",
+      "category": "蔬菜",
+      "nature": "凉",
+      "digestibility": "中",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [
+        "胃弱寒"
+      ],
+      "season_score": {
+        "春": 60,
+        "夏": 80,
+        "秋": 90,
+        "冬": 70
+      },
+      "notes": "秋藕最养人，胃弱者建议炖煮至软烂",
+      "iodine_level": "低"
+    },
+    {
+      "name": "海带",
+      "category": "蔬菜",
+      "nature": "寒",
+      "digestibility": "中",
+      "suitable_for": [
+        "通用"
+      ],
+      "avoid_for": [
+        "甲亢",
+        "胃弱寒"
+      ],
+      "season_score": {
+        "春": 70,
+        "夏": 80,
+        "秋": 70,
+        "冬": 60
+      },
+      "notes": "⚠ 甲亢忌食！高碘食物，胃弱寒者少食",
+      "iodine_level": "高"
+    },
+    {
+      "name": "西兰花",
+      "category": "蔬菜",
+      "nature": "平",
+      "digestibility": "中",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 70,
+        "秋": 80,
+        "冬": 65
+      },
+      "notes": "富含维C和膳食纤维，清炒或蒸食",
+      "iodine_level": "低"
+    },
+    {
+      "name": "冬瓜",
+      "category": "蔬菜",
+      "nature": "凉",
+      "digestibility": "高",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [
+        "胃弱寒"
+      ],
+      "season_score": {
+        "春": 65,
+        "夏": 95,
+        "秋": 60,
+        "冬": 50
+      },
+      "notes": "利水消肿，夏季祛湿首选",
+      "iodine_level": "低"
+    },
+    {
+      "name": "白菜",
+      "category": "蔬菜",
+      "nature": "平",
+      "digestibility": "高",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 60,
+        "秋": 85,
+        "冬": 90
+      },
+      "notes": "温和百搭，清炒炖煮皆宜，养胃润肠",
+      "iodine_level": "低"
+    },
+    {
+      "name": "丝瓜",
+      "category": "蔬菜",
+      "nature": "凉",
+      "digestibility": "高",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 95,
+        "秋": 60,
+        "冬": 50
+      },
+      "notes": "清热利水，夏季消暑好菜，煮汤温和",
+      "iodine_level": "低"
+    },
+    {
+      "name": "木耳",
+      "category": "蔬菜",
+      "nature": "平",
+      "digestibility": "中",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 65,
+        "秋": 85,
+        "冬": 80
+      },
+      "notes": "补铁佳品，炒菜或炖汤皆可",
+      "iodine_level": "低"
+    },
+    {
+      "name": "莴笋",
+      "category": "蔬菜",
+      "nature": "凉",
+      "digestibility": "高",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 90,
+        "夏": 70,
+        "秋": 60,
+        "冬": 50
+      },
+      "notes": "春季时令菜，清淡爽口，促进消化",
+      "iodine_level": "低"
+    },
+    {
+      "name": "茄子",
+      "category": "蔬菜",
+      "nature": "凉",
+      "digestibility": "高",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 60,
+        "夏": 90,
+        "秋": 70,
+        "冬": 50
+      },
+      "notes": "蒸食最佳，低脂软糯，夏季好菜",
+      "iodine_level": "低"
+    },
+    {
+      "name": "白萝卜",
+      "category": "蔬菜",
+      "nature": "凉",
+      "digestibility": "高",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 55,
+        "夏": 50,
+        "秋": 85,
+        "冬": 95
+      },
+      "notes": "消食化气，秋冬炖汤暖身",
+      "iodine_level": "低"
+    },
+    {
+      "name": "鲫鱼",
+      "category": "肉类",
+      "nature": "平",
+      "digestibility": "中",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 80,
+        "夏": 70,
+        "秋": 85,
+        "冬": 80
+      },
+      "notes": "清蒸最养生，蛋白质优质，脂肪低",
+      "iodine_level": "低"
+    },
+    {
+      "name": "鸡胸肉",
+      "category": "肉类",
+      "nature": "温",
+      "digestibility": "中",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 70,
+        "秋": 80,
+        "冬": 80
+      },
+      "notes": "低脂高蛋白，适合甲亢患者补充蛋白质",
+      "iodine_level": "低"
+    },
+    {
+      "name": "豆腐",
+      "category": "豆类",
+      "nature": "凉",
+      "digestibility": "高",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 85,
+        "秋": 75,
+        "冬": 65
+      },
+      "notes": "易消化，植物蛋白优质来源",
+      "iodine_level": "低"
+    },
+    {
+      "name": "鸡蛋",
+      "category": "肉类",
+      "nature": "平",
+      "digestibility": "高",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 80,
+        "夏": 75,
+        "秋": 75,
+        "冬": 80
+      },
+      "notes": "蒸蛋最养胃，蛋白质吸收率高",
+      "iodine_level": "低"
+    },
+    {
+      "name": "苹果",
+      "category": "水果",
+      "nature": "平",
+      "digestibility": "高",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 60,
+        "夏": 70,
+        "秋": 90,
+        "冬": 75
+      },
+      "notes": "煮苹果更适合胃弱者，四季皆宜",
+      "iodine_level": "低"
+    },
+    {
+      "name": "香蕉",
+      "category": "水果",
+      "nature": "寒",
+      "digestibility": "高",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [
+        "胃弱寒"
+      ],
+      "season_score": {
+        "春": 65,
+        "夏": 85,
+        "秋": 70,
+        "冬": 55
+      },
+      "notes": "含钾丰富，适合甲亢补充，胃弱者少量食用",
+      "iodine_level": "低"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "bm1",
+      "name": "燕麦片牛奶",
+      "meal_type": "早餐",
+      "meal_component": "主食",
+      "ingredients": [
+        "燕麦片",
+        "牛奶",
+        "红枣"
+      ],
+      "description": "燕麦片泡温牛奶，加红枣增甜，膳食纤维丰富",
+      "cooking_method": "冲泡",
+      "suitable_for": [
+        "甲亢",
+        "胃弱",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 70,
+        "秋": 80,
+        "冬": 85
+      },
+      "tags": [
+        "高纤维",
+        "早餐主食",
+        "快手"
+      ],
+      "difficulty": "简单",
+      "time": "5分钟",
+      "nutrition": {
+        "calories": 250,
+        "protein": 8,
+        "fat": 5,
+        "carbs": 38,
+        "fiber": 4
+      },
+      "steps": [
+        "取40g燕麦片放入碗中",
+        "牛奶200ml微波炉加热1分钟至温热（不要煮沸）",
+        "红枣3颗去核剪碎备用",
+        "将温牛奶倒入燕麦片中，搅拌均匀",
+        "撒上红枣碎，静置2分钟让燕麦变软即可食用"
+      ]
+    },
+    {
+      "id": "bm2",
+      "name": "燕麦片配坚果",
+      "meal_type": "早餐",
+      "meal_component": "主食",
+      "ingredients": [
+        "燕麦片",
+        "核桃(少量)",
+        "红枣",
+        "枸杞"
+      ],
+      "description": "燕麦片加少量坚果，温补不腻，适合秋冬",
+      "cooking_method": "冲泡",
+      "suitable_for": [
+        "甲亢",
+        "胃弱",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 65,
+        "秋": 85,
+        "冬": 90
+      },
+      "tags": [
+        "温补",
+        "坚果",
+        "秋冬推荐"
+      ],
+      "difficulty": "简单",
+      "time": "5分钟",
+      "nutrition": {
+        "calories": 280,
+        "protein": 8,
+        "fat": 8,
+        "carbs": 35,
+        "fiber": 4.5
+      },
+      "steps": [
+        "取40g燕麦片放入碗中",
+        "核桃2-3颗掰碎（不要太多，胃弱者少量即可）",
+        "红枣2颗去核剪碎，枸杞10粒洗净",
+        "燕麦片用温开水或温牛奶冲泡",
+        "撒上核桃碎、红枣、枸杞，搅匀后静置2分钟"
+      ]
+    },
+    {
+      "id": "bm3",
+      "name": "全麦馒头配豆浆",
+      "meal_type": "早餐",
+      "meal_component": "主食",
+      "ingredients": [
+        "全麦面粉",
+        "豆浆",
+        "红枣"
+      ],
+      "description": "全麦馒头配温豆浆，经典中式早餐，粗粮细作",
+      "cooking_method": "蒸+煮",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 70,
+        "秋": 80,
+        "冬": 85
+      },
+      "tags": [
+        "粗粮",
+        "植物蛋白",
+        "中式早餐"
+      ],
+      "difficulty": "简单",
+      "time": "15分钟(预制)",
+      "nutrition": {
+        "calories": 300,
+        "protein": 10,
+        "fat": 4,
+        "carbs": 45,
+        "fiber": 4
+      },
+      "steps": [
+        "全麦馒头提前蒸好（或购买现成全麦馒头）",
+        "馒头放蒸锅中大火蒸8分钟至热透",
+        "豆浆200ml倒入锅中小火加热至温热（70度左右）",
+        "红枣2颗洗净放入豆浆中一起加热增甜",
+        "馒头出锅后配温豆浆一起食用"
+      ]
+    },
+    {
+      "id": "bm4",
+      "name": "全麦馒头配蒸蛋",
+      "meal_type": "早餐",
+      "meal_component": "主食",
+      "ingredients": [
+        "全麦面粉",
+        "鸡蛋",
+        "枸杞"
+      ],
+      "description": "全麦馒头配嫩滑蒸蛋，碳水蛋白均衡",
+      "cooking_method": "蒸",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 80,
+        "夏": 75,
+        "秋": 75,
+        "冬": 80
+      },
+      "tags": [
+        "碳水蛋白均衡",
+        "中式早餐"
+      ],
+      "difficulty": "简单",
+      "time": "15分钟(预制)",
+      "nutrition": {
+        "calories": 310,
+        "protein": 13,
+        "fat": 6,
+        "carbs": 42,
+        "fiber": 3.5
+      },
+      "steps": [
+        "鸡蛋1个打入碗中，加温水1.5倍蛋液量搅匀",
+        "加少许盐调味，枸杞5粒点缀",
+        "碗上盖保鲜膜或盖子，防止水汽滴入",
+        "蒸锅水开后放入蛋液碗，中火蒸10分钟",
+        "全麦馒头同时蒸8分钟热透，搭配蒸蛋食用"
+      ]
+    },
+    {
+      "id": "rb1",
+      "name": "小米红豆粥",
+      "meal_type": "早餐",
+      "meal_component": "粥品",
+      "ingredients": [
+        "小米",
+        "红豆",
+        "红枣"
+      ],
+      "description": "温和养胃的经典粥品，小米搭配红豆补血养心",
+      "cooking_method": "煮粥",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 70,
+        "秋": 85,
+        "冬": 90
+      },
+      "tags": [
+        "养胃",
+        "易消化",
+        "温补"
+      ],
+      "difficulty": "简单",
+      "time": "30分钟",
+      "nutrition": {
+        "calories": 280,
+        "protein": 7,
+        "fat": 2.5,
+        "carbs": 52,
+        "fiber": 3
+      },
+      "steps": [
+        "红豆20g提前浸泡2小时（或用高压锅煮10分钟）",
+        "小米50g淘洗干净，红枣3颗去核",
+        "锅中加600ml水，大火烧开后下红豆",
+        "红豆煮15分钟后加入小米和红枣，转中小火",
+        "煮15分钟至粥粘稠，关火焖5分钟即可"
+      ]
+    },
+    {
+      "id": "rb2",
+      "name": "山药红豆粥",
+      "meal_type": "早餐",
+      "meal_component": "粥品",
+      "ingredients": [
+        "山药",
+        "红豆",
+        "小米"
+      ],
+      "description": "山药健脾、红豆利水，双重养胃组合",
+      "cooking_method": "煮粥",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 75,
+        "秋": 80,
+        "冬": 85
+      },
+      "tags": [
+        "健脾",
+        "养胃",
+        "利水"
+      ],
+      "difficulty": "简单",
+      "time": "35分钟",
+      "nutrition": {
+        "calories": 300,
+        "protein": 7,
+        "fat": 2.5,
+        "carbs": 55,
+        "fiber": 3.5
+      },
+      "steps": [
+        "红豆20g提前浸泡2小时",
+        "山药100g去皮切小段（戴手套防过敏）",
+        "小米50g淘洗干净",
+        "锅中加700ml水烧开，先下红豆煮15分钟",
+        "加入小米和山药段，中小火煮20分钟至粥稠即可"
+      ]
+    },
+    {
+      "id": "rb3",
+      "name": "鸡胸肉粥",
+      "meal_type": "早餐",
+      "meal_component": "粥品",
+      "ingredients": [
+        "鸡胸肉",
+        "小米",
+        "胡萝卜"
+      ],
+      "description": "低脂高蛋白粥品，补充蛋白质佳选",
+      "cooking_method": "煮粥",
+      "suitable_for": [
+        "甲亢",
+        "胃弱",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 70,
+        "秋": 80,
+        "冬": 85
+      },
+      "tags": [
+        "低脂",
+        "高蛋白",
+        "易消化"
+      ],
+      "difficulty": "简单",
+      "time": "35分钟",
+      "nutrition": {
+        "calories": 320,
+        "protein": 15,
+        "fat": 3.5,
+        "carbs": 45,
+        "fiber": 2.5
+      },
+      "steps": [
+        "鸡胸肉50g切丝，用少许盐和姜汁腌制5分钟",
+        "小米50g淘洗干净，胡萝卜30g切小丁",
+        "锅中加600ml水烧开，下小米煮15分钟",
+        "加入胡萝卜丁煮5分钟",
+        "最后加入鸡胸肉丝煮5分钟至肉变白，关火焖3分钟"
+      ]
+    },
+    {
+      "id": "rb4",
+      "name": "苹果山药粥",
+      "meal_type": "早餐",
+      "meal_component": "粥品",
+      "ingredients": [
+        "苹果",
+        "山药",
+        "小米"
+      ],
+      "description": "苹果煮粥温润养胃，山药健脾，轻食早餐",
+      "cooking_method": "煮粥",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 65,
+        "夏": 60,
+        "秋": 85,
+        "冬": 80
+      },
+      "tags": [
+        "养胃",
+        "轻食"
+      ],
+      "difficulty": "简单",
+      "time": "30分钟",
+      "nutrition": {
+        "calories": 260,
+        "protein": 5,
+        "fat": 2,
+        "carbs": 50,
+        "fiber": 4
+      },
+      "steps": [
+        "苹果半个去皮切小块（煮粥苹果不要太酸）",
+        "山药80g去皮切小段",
+        "小米50g淘洗干净",
+        "锅中加600ml水烧开，下小米和山药煮15分钟",
+        "加入苹果块再煮10分钟，粥变稠果香四溢即可"
+      ]
+    },
+    {
+      "id": "rb5",
+      "name": "红薯小米粥",
+      "meal_type": "早餐",
+      "meal_component": "粥品",
+      "ingredients": [
+        "红薯",
+        "小米",
+        "红枣"
+      ],
+      "description": "红薯甜糯配小米，秋冬暖胃经典粥",
+      "cooking_method": "煮粥",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 60,
+        "夏": 55,
+        "秋": 90,
+        "冬": 85
+      },
+      "tags": [
+        "养胃",
+        "秋冬推荐"
+      ],
+      "difficulty": "简单",
+      "time": "30分钟",
+      "nutrition": {
+        "calories": 290,
+        "protein": 5,
+        "fat": 2,
+        "carbs": 54,
+        "fiber": 4.5
+      },
+      "steps": [
+        "红薯100g去皮切小块",
+        "小米50g淘洗干净，红枣3颗去核",
+        "锅中加600ml水烧开，下小米煮10分钟",
+        "加入红薯块和红枣，中小火煮15分钟",
+        "至红薯软糯粥粘稠，关火焖3分钟"
+      ]
+    },
+    {
+      "id": "rb6",
+      "name": "蛋花粥",
+      "meal_type": "早餐",
+      "meal_component": "粥品",
+      "ingredients": [
+        "大米",
+        "鸡蛋",
+        "枸杞"
+      ],
+      "description": "清淡蛋花粥，蛋白质补充，简单快手",
+      "cooking_method": "煮粥",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 80,
+        "秋": 70,
+        "冬": 75
+      },
+      "tags": [
+        "快手",
+        "蛋白补充"
+      ],
+      "difficulty": "简单",
+      "time": "15分钟",
+      "nutrition": {
+        "calories": 250,
+        "protein": 10,
+        "fat": 4,
+        "carbs": 40,
+        "fiber": 1.5
+      },
+      "steps": [
+        "大米30g淘洗干净，鸡蛋1个打散备用",
+        "锅中加400ml水烧开，下大米煮10分钟至粥稠",
+        "枸杞10粒洗净",
+        "粥快好时转大火，将蛋液沿锅边缓缓倒入",
+        "蛋液自然散开成蛋花，撒入枸杞，关火即可"
+      ]
+    },
+    {
+      "id": "rt1",
+      "name": "菠菜豆腐汤",
+      "meal_type": "午餐",
+      "meal_component": "汤",
+      "ingredients": [
+        "菠菜",
+        "豆腐",
+        "姜"
+      ],
+      "description": "豆腐补蛋白，菠菜补铁，暖胃好汤",
+      "cooking_method": "煮汤",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 90,
+        "夏": 75,
+        "秋": 70,
+        "冬": 65
+      },
+      "tags": [
+        "补铁",
+        "植物蛋白"
+      ],
+      "difficulty": "简单",
+      "time": "15分钟",
+      "nutrition": {
+        "calories": 150,
+        "protein": 10,
+        "fat": 5,
+        "carbs": 10,
+        "fiber": 2.5
+      },
+      "steps": [
+        "菠菜150g洗净切段，豆腐150g切小块",
+        "姜2片切丝备用",
+        "锅中加500ml水烧开，放入姜丝煮1分钟出味",
+        "下豆腐块煮5分钟",
+        "最后加入菠菜煮2分钟至变软，加少许盐调味即可"
+      ]
+    },
+    {
+      "id": "rt2",
+      "name": "山药鸡汤",
+      "meal_type": "午餐",
+      "meal_component": "汤",
+      "ingredients": [
+        "山药",
+        "鸡胸肉",
+        "红枣",
+        "姜"
+      ],
+      "description": "山药健脾、鸡肉温补，养胃暖身好汤",
+      "cooking_method": "炖汤",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 65,
+        "秋": 85,
+        "冬": 90
+      },
+      "tags": [
+        "养胃",
+        "温补",
+        "健脾"
+      ],
+      "difficulty": "中等",
+      "time": "45分钟",
+      "nutrition": {
+        "calories": 180,
+        "protein": 12,
+        "fat": 5,
+        "carbs": 14,
+        "fiber": 2.5
+      },
+      "steps": [
+        "鸡胸肉100g切块，冷水下锅焯水去腥，捞出洗净",
+        "山药100g去皮切滚刀块（戴手套）",
+        "红枣3颗去核，姜3片",
+        "锅中加800ml水，放入鸡肉、姜、红枣，大火烧开后转小火炖30分钟",
+        "加入山药块再炖15分钟至山药软糯，加少许盐调味"
+      ]
+    },
+    {
+      "id": "rt3",
+      "name": "番茄蛋花汤",
+      "meal_type": "午餐",
+      "meal_component": "汤",
+      "ingredients": [
+        "番茄",
+        "鸡蛋",
+        "香菜"
+      ],
+      "description": "酸甜开胃，番茄富含维C，蛋花补充蛋白",
+      "cooking_method": "煮汤",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 80,
+        "夏": 90,
+        "秋": 70,
+        "冬": 60
+      },
+      "tags": [
+        "开胃",
+        "维生素"
+      ],
+      "difficulty": "简单",
+      "time": "10分钟",
+      "nutrition": {
+        "calories": 130,
+        "protein": 8,
+        "fat": 5,
+        "carbs": 8,
+        "fiber": 1.5
+      },
+      "steps": [
+        "番茄1个切小块，鸡蛋1个打散",
+        "锅中加少许油，下番茄翻炒至出汁变软",
+        "加500ml水烧开煮3分钟",
+        "沿锅边缓缓倒入蛋液，自然形成蛋花",
+        "撒香菜碎，加少许盐调味即可出锅"
+      ]
+    },
+    {
+      "id": "rt4",
+      "name": "莲藕排骨汤",
+      "meal_type": "午餐",
+      "meal_component": "汤",
+      "ingredients": [
+        "莲藕",
+        "排骨(少量)",
+        "红枣",
+        "姜"
+      ],
+      "description": "秋藕最养人，排骨少量提鲜，滋补不腻",
+      "cooking_method": "炖汤",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [
+        "胃弱寒"
+      ],
+      "season_score": {
+        "春": 60,
+        "夏": 65,
+        "秋": 95,
+        "冬": 75
+      },
+      "tags": [
+        "滋补",
+        "秋季推荐"
+      ],
+      "difficulty": "中等",
+      "time": "60分钟",
+      "nutrition": {
+        "calories": 220,
+        "protein": 14,
+        "fat": 8,
+        "carbs": 18,
+        "fiber": 3
+      },
+      "steps": [
+        "排骨150g冷水下锅焯水3分钟，捞出洗净",
+        "莲藕200g去皮切厚片",
+        "红枣4颗去核，姜3片",
+        "锅中加1000ml水，放入排骨、姜、红枣大火烧开转小火炖40分钟",
+        "加入莲藕片再炖20分钟至藕粉烂，加少许盐调味"
+      ]
+    },
+    {
+      "id": "rt5",
+      "name": "丝瓜蛋汤",
+      "meal_type": "午餐",
+      "meal_component": "汤",
+      "ingredients": [
+        "丝瓜",
+        "鸡蛋",
+        "姜"
+      ],
+      "description": "丝瓜清热利水，蛋汤温和，夏季消暑首选",
+      "cooking_method": "煮汤",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 95,
+        "秋": 60,
+        "冬": 50
+      },
+      "tags": [
+        "夏季推荐",
+        "清热",
+        "轻食"
+      ],
+      "difficulty": "简单",
+      "time": "10分钟",
+      "nutrition": {
+        "calories": 120,
+        "protein": 7,
+        "fat": 4,
+        "carbs": 6,
+        "fiber": 1.5
+      },
+      "steps": [
+        "丝瓜1根去皮切滚刀块",
+        "鸡蛋1个打散，姜2片切丝",
+        "锅中加500ml水烧开，放入姜丝和丝瓜煮3分钟",
+        "丝瓜变软后沿锅边倒入蛋液",
+        "蛋花散开后加少许盐，即可出锅"
+      ]
+    },
+    {
+      "id": "rt6",
+      "name": "白萝卜牛腩汤(少量)",
+      "meal_type": "午餐",
+      "meal_component": "汤",
+      "ingredients": [
+        "白萝卜",
+        "牛腩(少量)",
+        "姜"
+      ],
+      "description": "白萝卜消食化气，少量牛腩提鲜，秋冬暖身",
+      "cooking_method": "炖汤",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 55,
+        "夏": 50,
+        "秋": 85,
+        "冬": 95
+      },
+      "tags": [
+        "秋冬推荐",
+        "消食",
+        "暖身"
+      ],
+      "difficulty": "中等",
+      "time": "60分钟",
+      "nutrition": {
+        "calories": 200,
+        "protein": 14,
+        "fat": 8,
+        "carbs": 12,
+        "fiber": 2.5
+      },
+      "steps": [
+        "牛腩100g切块冷水焯水3分钟，捞出洗净",
+        "白萝卜200g去皮切厚片",
+        "姜3片备用",
+        "锅中加800ml水，放入牛腩和姜片大火烧开转小火炖40分钟",
+        "加入白萝卜再炖20分钟至萝卜透明软烂，加少许盐调味"
+      ]
+    },
+    {
+      "id": "rt7",
+      "name": "鲫鱼豆腐汤",
+      "meal_type": "午餐",
+      "meal_component": "汤",
+      "ingredients": [
+        "鲫鱼",
+        "豆腐",
+        "姜",
+        "葱"
+      ],
+      "description": "鱼肉鲜嫩配豆腐，高蛋白低脂肪，温补养胃",
+      "cooking_method": "煮汤",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 80,
+        "夏": 70,
+        "秋": 85,
+        "冬": 80
+      },
+      "tags": [
+        "高蛋白",
+        "养胃"
+      ],
+      "difficulty": "中等",
+      "time": "25分钟",
+      "nutrition": {
+        "calories": 160,
+        "protein": 14,
+        "fat": 5,
+        "carbs": 6,
+        "fiber": 1.5
+      },
+      "steps": [
+        "鲫鱼1条（约200g）洗净，两面各划2刀",
+        "锅中加少许油，下姜片2片，放入鲫鱼两面煎至微黄",
+        "加600ml开水（开水煮鱼汤更白），大火煮10分钟",
+        "豆腐150g切小块放入锅中，继续煮10分钟",
+        "撒葱花，加少许盐调味，汤白鲜美即可出锅"
+      ]
+    },
+    {
+      "id": "rt8",
+      "name": "胡萝卜土豆排骨汤",
+      "meal_type": "晚餐",
+      "meal_component": "汤",
+      "ingredients": [
+        "胡萝卜",
+        "土豆",
+        "排骨(少量)",
+        "姜"
+      ],
+      "description": "根茎类煲汤，温和滋养，秋冬暖胃",
+      "cooking_method": "炖汤",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 60,
+        "夏": 55,
+        "秋": 85,
+        "冬": 95
+      },
+      "tags": [
+        "秋冬推荐",
+        "养胃"
+      ],
+      "difficulty": "中等",
+      "time": "50分钟",
+      "nutrition": {
+        "calories": 200,
+        "protein": 12,
+        "fat": 6,
+        "carbs": 22,
+        "fiber": 3
+      },
+      "steps": [
+        "排骨150g冷水焯水3分钟捞出洗净",
+        "胡萝卜1根切滚刀块，土豆1个切厚片",
+        "姜3片备用",
+        "锅中加800ml水，放入排骨和姜片大火烧开转小火炖30分钟",
+        "加入胡萝卜和土豆再炖20分钟至根茎类软烂，加少许盐调味"
+      ]
+    },
+    {
+      "id": "rt9",
+      "name": "冬瓜排骨汤",
+      "meal_type": "晚餐",
+      "meal_component": "汤",
+      "ingredients": [
+        "冬瓜",
+        "排骨(少量)",
+        "姜"
+      ],
+      "description": "冬瓜利水消肿，排骨少量提鲜，夏季祛湿首选",
+      "cooking_method": "炖汤",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [
+        "胃弱寒"
+      ],
+      "season_score": {
+        "春": 70,
+        "夏": 95,
+        "秋": 60,
+        "冬": 50
+      },
+      "tags": [
+        "祛湿",
+        "夏季推荐"
+      ],
+      "difficulty": "中等",
+      "time": "40分钟",
+      "nutrition": {
+        "calories": 170,
+        "protein": 10,
+        "fat": 6,
+        "carbs": 12,
+        "fiber": 2
+      },
+      "steps": [
+        "排骨100g冷水焯水3分钟捞出",
+        "冬瓜200g去皮切厚片",
+        "姜3片备用",
+        "锅中加600ml水，放入排骨和姜片大火烧开转小火炖25分钟",
+        "加入冬瓜片再炖15分钟至冬瓜透明，加少许盐调味"
+      ]
+    },
+    {
+      "id": "rt10",
+      "name": "小米南瓜浓汤",
+      "meal_type": "晚餐",
+      "meal_component": "汤",
+      "ingredients": [
+        "小米",
+        "南瓜",
+        "红枣"
+      ],
+      "description": "小米南瓜打成浓汤，细腻暖胃，易消化",
+      "cooking_method": "煮汤",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 65,
+        "夏": 60,
+        "秋": 90,
+        "冬": 85
+      },
+      "tags": [
+        "养胃",
+        "易消化"
+      ],
+      "difficulty": "简单",
+      "time": "20分钟",
+      "nutrition": {
+        "calories": 160,
+        "protein": 5,
+        "fat": 3,
+        "carbs": 28,
+        "fiber": 3.5
+      },
+      "steps": [
+        "南瓜150g去皮切块，小米30g淘洗",
+        "红枣3颗去核",
+        "锅中加500ml水烧开，下小米煮10分钟",
+        "加入南瓜块和红枣煮10分钟至南瓜软烂",
+        "用勺子将南瓜压碎融入汤中，形成浓汤质地即可"
+      ]
+    },
+    {
+      "id": "rt11",
+      "name": "番茄豆腐汤",
+      "meal_type": "晚餐",
+      "meal_component": "汤",
+      "ingredients": [
+        "番茄",
+        "豆腐",
+        "姜"
+      ],
+      "description": "番茄酸甜配豆腐，低脂高蛋白，晚餐轻汤",
+      "cooking_method": "煮汤",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 80,
+        "夏": 85,
+        "秋": 70,
+        "冬": 60
+      },
+      "tags": [
+        "轻食",
+        "植物蛋白"
+      ],
+      "difficulty": "简单",
+      "time": "10分钟",
+      "nutrition": {
+        "calories": 120,
+        "protein": 7,
+        "fat": 3,
+        "carbs": 8,
+        "fiber": 2
+      },
+      "steps": [
+        "番茄1个切小块，豆腐100g切小方块",
+        "姜2片切末",
+        "锅中加少许油，下姜末和番茄翻炒至出汁",
+        "加400ml水烧开，下豆腐块煮5分钟",
+        "加少许盐调味，汤微酸清淡即可出锅"
+      ]
+    },
+    {
+      "id": "rt12",
+      "name": "蛋花蔬菜汤",
+      "meal_type": "晚餐",
+      "meal_component": "汤",
+      "ingredients": [
+        "鸡蛋",
+        "菠菜",
+        "胡萝卜",
+        "姜"
+      ],
+      "description": "蛋花配时蔬，清淡营养，晚餐轻食首选",
+      "cooking_method": "煮汤",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 80,
+        "夏": 70,
+        "秋": 75,
+        "冬": 75
+      },
+      "tags": [
+        "轻食",
+        "快手"
+      ],
+      "difficulty": "简单",
+      "time": "10分钟",
+      "nutrition": {
+        "calories": 110,
+        "protein": 8,
+        "fat": 4,
+        "carbs": 6,
+        "fiber": 2
+      },
+      "steps": [
+        "菠菜50g洗净切段，胡萝卜30g切薄片",
+        "鸡蛋1个打散，姜2片",
+        "锅中加400ml水烧开，放入姜片和胡萝卜煮3分钟",
+        "加入菠菜煮1分钟，沿锅边倒入蛋液",
+        "蛋花散开后加少许盐即可出锅"
+      ]
+    },
+    {
+      "id": "rh1",
+      "name": "清蒸鲫鱼",
+      "meal_type": "午餐",
+      "meal_component": "荤菜",
+      "ingredients": [
+        "鲫鱼",
+        "葱",
+        "姜"
+      ],
+      "description": "清蒸保留鱼肉鲜嫩，蛋白质优质低脂",
+      "cooking_method": "清蒸",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 80,
+        "夏": 70,
+        "秋": 85,
+        "冬": 80
+      },
+      "tags": [
+        "低脂",
+        "高蛋白",
+        "清淡"
+      ],
+      "difficulty": "中等",
+      "time": "20分钟",
+      "nutrition": {
+        "calories": 160,
+        "protein": 18,
+        "fat": 5,
+        "carbs": 2,
+        "fiber": 0
+      },
+      "steps": [
+        "鲫鱼1条约200g洗净，鱼身两面各划3刀便于入味",
+        "鱼身内外抹少许盐，塞入姜丝3片",
+        "盘底铺葱段，鱼放在葱上",
+        "蒸锅水开后放入鱼盘，大火蒸12分钟",
+        "出锅后淋上少许蒸鱼豉油，撒新鲜葱丝即可"
+      ]
+    },
+    {
+      "id": "rh2",
+      "name": "鸡胸肉蒸山药",
+      "meal_type": "午餐",
+      "meal_component": "荤菜",
+      "ingredients": [
+        "鸡胸肉",
+        "山药",
+        "姜"
+      ],
+      "description": "鸡胸肉低脂高蛋白，山药健脾，蒸制温和不油腻",
+      "cooking_method": "清蒸",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 70,
+        "秋": 80,
+        "冬": 85
+      },
+      "tags": [
+        "低脂",
+        "高蛋白",
+        "养胃"
+      ],
+      "difficulty": "简单",
+      "time": "25分钟",
+      "nutrition": {
+        "calories": 180,
+        "protein": 20,
+        "fat": 4,
+        "carbs": 10,
+        "fiber": 1.5
+      },
+      "steps": [
+        "鸡胸肉120g切薄片，用少许盐和姜汁腌5分钟",
+        "山药100g去皮切厚片铺在盘底（戴手套）",
+        "将腌好的鸡胸肉片铺在山药上",
+        "蒸锅水开后放入，大火蒸15分钟",
+        "出锅后淋少许蒸鱼豉油或生抽即可"
+      ]
+    },
+    {
+      "id": "rh3",
+      "name": "红烧鸡胸肉",
+      "meal_type": "午餐",
+      "meal_component": "荤菜",
+      "ingredients": [
+        "鸡胸肉",
+        "胡萝卜",
+        "酱油(少量)",
+        "姜"
+      ],
+      "description": "红烧调味清淡，鸡胸肉低脂，胡萝卜增色增营养",
+      "cooking_method": "红烧",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 65,
+        "秋": 80,
+        "冬": 85
+      },
+      "tags": [
+        "低脂",
+        "高蛋白"
+      ],
+      "difficulty": "简单",
+      "time": "20分钟",
+      "nutrition": {
+        "calories": 180,
+        "protein": 18,
+        "fat": 6,
+        "carbs": 8,
+        "fiber": 1.5
+      },
+      "steps": [
+        "鸡胸肉120g切块，胡萝卜50g切滚刀块",
+        "锅中加少许油，下姜片2片，放入鸡胸肉块翻炒至变色",
+        "加入胡萝卜块继续翻炒1分钟",
+        "加1小勺酱油（不要太多）、200ml水，大火烧开转小火焖10分钟",
+        "汁收至浓稠裹住食材即可出锅"
+      ]
+    },
+    {
+      "id": "rh4",
+      "name": "清蒸鸡块",
+      "meal_type": "午餐",
+      "meal_component": "荤菜",
+      "ingredients": [
+        "鸡腿肉(去皮)",
+        "姜",
+        "葱"
+      ],
+      "description": "去皮鸡肉清蒸，低脂高蛋白，温和不刺激",
+      "cooking_method": "清蒸",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 70,
+        "秋": 80,
+        "冬": 85
+      },
+      "tags": [
+        "低脂",
+        "温和"
+      ],
+      "difficulty": "简单",
+      "time": "25分钟",
+      "nutrition": {
+        "calories": 170,
+        "protein": 20,
+        "fat": 5,
+        "carbs": 2,
+        "fiber": 0
+      },
+      "steps": [
+        "鸡腿1个去皮去骨，切块（去皮减脂很重要）",
+        "鸡块用少许盐和姜片腌制5分钟",
+        "盘底铺葱段，鸡块放在葱上",
+        "蒸锅水开后放入，大火蒸15分钟至鸡肉熟透",
+        "出锅后可淋少许生抽调味"
+      ]
+    },
+    {
+      "id": "rh5",
+      "name": "番茄炖牛腩(少量)",
+      "meal_type": "午餐",
+      "meal_component": "荤菜",
+      "ingredients": [
+        "牛腩(少量)",
+        "番茄",
+        "姜"
+      ],
+      "description": "番茄炖牛腩，酸甜开胃，少量牛腩补充铁质",
+      "cooking_method": "炖煮",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 65,
+        "夏": 55,
+        "秋": 85,
+        "冬": 90
+      },
+      "tags": [
+        "补铁",
+        "秋冬推荐"
+      ],
+      "difficulty": "中等",
+      "time": "40分钟",
+      "nutrition": {
+        "calories": 200,
+        "protein": 16,
+        "fat": 8,
+        "carbs": 8,
+        "fiber": 1.5
+      },
+      "steps": [
+        "牛腩80g切块冷水焯水3分钟捞出",
+        "番茄2个切小块",
+        "锅中加少许油，下姜片2片和牛腩翻炒1分钟",
+        "加入番茄块翻炒至出汁，加300ml水大火烧开转小火炖30分钟",
+        "牛腩软烂番茄融入汤汁，加少许盐调味出锅"
+      ]
+    },
+    {
+      "id": "rh6",
+      "name": "蒜香鸡胸肉",
+      "meal_type": "午餐",
+      "meal_component": "荤菜",
+      "ingredients": [
+        "鸡胸肉",
+        "蒜(少量)",
+        "姜"
+      ],
+      "description": "少量蒜香调味，鸡胸肉低脂，快炒3分钟出锅",
+      "cooking_method": "快炒",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 65,
+        "秋": 75,
+        "冬": 80
+      },
+      "tags": [
+        "快手",
+        "低脂"
+      ],
+      "difficulty": "简单",
+      "time": "8分钟",
+      "nutrition": {
+        "calories": 170,
+        "protein": 18,
+        "fat": 5,
+        "carbs": 3,
+        "fiber": 0.5
+      },
+      "steps": [
+        "鸡胸肉120g切薄片，蒜2瓣切末",
+        "锅中加1小勺油，下蒜末和姜片爆香",
+        "放入鸡胸肉片大火快炒2分钟至变色",
+        "加少许盐调味，继续翻炒1分钟",
+        "肉片全变白即可出锅（不要炒太久防变柴）"
+      ]
+    },
+    {
+      "id": "rh7",
+      "name": "虾仁蒸蛋",
+      "meal_type": "晚餐",
+      "meal_component": "荤菜",
+      "ingredients": [
+        "虾仁(少量)",
+        "鸡蛋",
+        "姜"
+      ],
+      "description": "蒸蛋嫩滑，虾仁少量提鲜，蛋白质丰富易消化",
+      "cooking_method": "清蒸",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 80,
+        "秋": 75,
+        "冬": 70
+      },
+      "tags": [
+        "易消化",
+        "高蛋白"
+      ],
+      "difficulty": "简单",
+      "time": "15分钟",
+      "nutrition": {
+        "calories": 160,
+        "protein": 14,
+        "fat": 7,
+        "carbs": 3,
+        "fiber": 0.5
+      },
+      "steps": [
+        "虾仁6-8只洗净，鸡蛋2个打散",
+        "蛋液加1.5倍温水搅匀，加少许盐",
+        "碗上盖保鲜膜，蒸锅水开后放入蛋液碗蒸8分钟",
+        "8分钟后揭开保鲜膜，将虾仁铺在半凝固的蛋面上",
+        "再盖保鲜膜蒸5分钟至蛋全凝固虾仁变红，出锅淋少许生抽"
+      ]
+    },
+    {
+      "id": "rh8",
+      "name": "清炖排骨山药",
+      "meal_type": "晚餐",
+      "meal_component": "荤菜",
+      "ingredients": [
+        "排骨(少量)",
+        "山药",
+        "胡萝卜",
+        "姜"
+      ],
+      "description": "少量排骨清炖，山药胡萝卜健脾养胃，温和滋补",
+      "cooking_method": "清炖",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 65,
+        "夏": 55,
+        "秋": 85,
+        "冬": 95
+      },
+      "tags": [
+        "养胃",
+        "温补",
+        "秋冬推荐"
+      ],
+      "difficulty": "中等",
+      "time": "40分钟",
+      "nutrition": {
+        "calories": 200,
+        "protein": 14,
+        "fat": 10,
+        "carbs": 10,
+        "fiber": 1.5
+      },
+      "steps": [
+        "排骨100g冷水焯水3分钟捞出洗净",
+        "山药80g去皮切滚刀块，胡萝卜50g切块",
+        "姜3片备用",
+        "锅中加500ml水，放入排骨和姜片大火烧开转小火炖25分钟",
+        "加入山药和胡萝卜再炖15分钟至根茎类软烂，加少许盐调味"
+      ]
+    },
+    {
+      "id": "rh9",
+      "name": "白灼鱼片",
+      "meal_type": "晚餐",
+      "meal_component": "荤菜",
+      "ingredients": [
+        "鱼片(淡水鱼)",
+        "姜",
+        "葱"
+      ],
+      "description": "白灼保留鱼肉原味，淡水鱼低碘低脂，甲亢安心吃",
+      "cooking_method": "白灼",
+      "suitable_for": [
+        "甲亢",
+        "胃弱",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 80,
+        "夏": 75,
+        "秋": 80,
+        "冬": 75
+      },
+      "tags": [
+        "低脂",
+        "低碘",
+        "清淡"
+      ],
+      "difficulty": "简单",
+      "time": "10分钟",
+      "nutrition": {
+        "calories": 130,
+        "protein": 16,
+        "fat": 3,
+        "carbs": 1,
+        "fiber": 0
+      },
+      "steps": [
+        "淡水鱼片150g（鲈鱼或草鱼）洗净沥干",
+        "锅中加500ml水烧开，放入姜片3片和葱段",
+        "水沸后放入鱼片，轻轻拨散",
+        "鱼片变白即熟（约2-3分钟，不要煮久）",
+        "捞出鱼片装盘，淋少许蒸鱼豉油即可"
+      ]
+    },
+    {
+      "id": "rh10",
+      "name": "鸡蛋炒豆腐",
+      "meal_type": "晚餐",
+      "meal_component": "荤菜",
+      "ingredients": [
+        "鸡蛋",
+        "豆腐",
+        "葱"
+      ],
+      "description": "鸡蛋豆腐同炒，双重蛋白补充，清淡不油腻",
+      "cooking_method": "轻炒",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 70,
+        "秋": 75,
+        "冬": 80
+      },
+      "tags": [
+        "植物蛋白",
+        "轻食"
+      ],
+      "difficulty": "简单",
+      "time": "10分钟",
+      "nutrition": {
+        "calories": 170,
+        "protein": 14,
+        "fat": 8,
+        "carbs": 5,
+        "fiber": 1
+      },
+      "steps": [
+        "鸡蛋1个打散，豆腐100g切小方块",
+        "葱1根切葱花",
+        "锅中加1小勺油，倒入蛋液炒至半凝固盛出",
+        "同一锅中放入豆腐块轻轻翻炒2分钟",
+        "倒回鸡蛋，撒葱花，加少许盐炒匀即可出锅"
+      ]
+    },
+    {
+      "id": "rh11",
+      "name": "鸡丝拌黄瓜",
+      "meal_type": "晚餐",
+      "meal_component": "荤菜",
+      "ingredients": [
+        "鸡胸肉(熟)",
+        "黄瓜",
+        "酱油(少量)"
+      ],
+      "description": "熟鸡胸撕丝拌黄瓜，清爽低脂，夏季晚餐首选",
+      "cooking_method": "凉拌",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [
+        "胃弱寒"
+      ],
+      "season_score": {
+        "春": 65,
+        "夏": 95,
+        "秋": 60,
+        "冬": 45
+      },
+      "tags": [
+        "夏季推荐",
+        "清爽"
+      ],
+      "difficulty": "简单",
+      "time": "5分钟(预制鸡丝)",
+      "nutrition": {
+        "calories": 140,
+        "protein": 15,
+        "fat": 4,
+        "carbs": 4,
+        "fiber": 1
+      },
+      "steps": [
+        "鸡胸肉80g提前煮熟（可和早餐粥一起煮），冷却后撕成丝",
+        "黄瓜1根去皮切细丝",
+        "将鸡丝和黄瓜丝放入碗中",
+        "加1小勺酱油和几滴香油拌匀",
+        "装盘即可食用（胃弱者可将黄瓜微波30秒后再拌）"
+      ]
+    },
+    {
+      "id": "rh12",
+      "name": "清蒸鸡腿(去皮)",
+      "meal_type": "晚餐",
+      "meal_component": "荤菜",
+      "ingredients": [
+        "鸡腿(去皮)",
+        "姜",
+        "葱"
+      ],
+      "description": "去皮鸡腿清蒸，蛋白质丰富，温和不刺激",
+      "cooking_method": "清蒸",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 70,
+        "秋": 80,
+        "冬": 85
+      },
+      "tags": [
+        "温和",
+        "高蛋白"
+      ],
+      "difficulty": "简单",
+      "time": "25分钟",
+      "nutrition": {
+        "calories": 160,
+        "protein": 18,
+        "fat": 5,
+        "carbs": 1,
+        "fiber": 0
+      },
+      "steps": [
+        "鸡腿1个用刀去皮（皮含大量脂肪）",
+        "去骨后切块，用少许盐和姜片腌5分钟",
+        "盘底铺葱段，鸡腿块放在葱上",
+        "蒸锅水开后放入，大火蒸15分钟至鸡肉熟透",
+        "出锅后淋少许生抽即可食用"
+      ]
+    },
+    {
+      "id": "rv1",
+      "name": "蒸南瓜",
+      "meal_type": "午餐",
+      "meal_component": "素菜",
+      "ingredients": [
+        "南瓜"
+      ],
+      "description": "蒸南瓜软糯甜香，补中益气，养胃佳品",
+      "cooking_method": "蒸",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 65,
+        "夏": 70,
+        "秋": 90,
+        "冬": 85
+      },
+      "tags": [
+        "养胃",
+        "温补"
+      ],
+      "difficulty": "简单",
+      "time": "15分钟",
+      "nutrition": {
+        "calories": 110,
+        "protein": 2.5,
+        "fat": 1,
+        "carbs": 22,
+        "fiber": 3
+      },
+      "steps": [
+        "南瓜200g去皮切块（约3cm厚）",
+        "将南瓜块放入蒸盘中，不需要加任何调料",
+        "蒸锅水开后放入，大火蒸12分钟",
+        "用筷子能轻松戳穿即说明南瓜已蒸好",
+        "出锅即可食用，南瓜本身甜香无需额外调味"
+      ]
+    },
+    {
+      "id": "rv2",
+      "name": "清炒菠菜",
+      "meal_type": "午餐",
+      "meal_component": "素菜",
+      "ingredients": [
+        "菠菜",
+        "蒜(少量)",
+        "姜"
+      ],
+      "description": "菠菜含铁丰富，少量蒜姜调味，烫熟后食用更养胃",
+      "cooking_method": "清炒",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 90,
+        "夏": 75,
+        "秋": 70,
+        "冬": 60
+      },
+      "tags": [
+        "补铁",
+        "春季推荐"
+      ],
+      "difficulty": "简单",
+      "time": "8分钟",
+      "nutrition": {
+        "calories": 80,
+        "protein": 4,
+        "fat": 4,
+        "carbs": 6,
+        "fiber": 2.5
+      },
+      "steps": [
+        "菠菜200g洗净，蒜1瓣切片，姜2片切丝",
+        "锅中加1小勺油，下蒜片和姜丝爆香",
+        "先下菠菜梗翻炒1分钟",
+        "再下菠菜叶快速翻炒至变软出水",
+        "加少许盐调味，30秒内出锅（菠菜不宜炒太久）"
+      ]
+    },
+    {
+      "id": "rv3",
+      "name": "蒸山药",
+      "meal_type": "午餐",
+      "meal_component": "素菜",
+      "ingredients": [
+        "山药"
+      ],
+      "description": "蒸山药原味软糯，健脾养胃第一菜",
+      "cooking_method": "蒸",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 65,
+        "夏": 70,
+        "秋": 85,
+        "冬": 90
+      },
+      "tags": [
+        "健脾",
+        "养胃"
+      ],
+      "difficulty": "简单",
+      "time": "20分钟",
+      "nutrition": {
+        "calories": 120,
+        "protein": 3.5,
+        "fat": 1,
+        "carbs": 26,
+        "fiber": 2.5
+      },
+      "steps": [
+        "山药150g去皮切段（戴手套防过敏）",
+        "切约5cm长段放入蒸盘",
+        "蒸锅水开后放入，大火蒸15分钟",
+        "筷子能轻松戳穿即蒸好",
+        "可蘸少许蜂蜜或直接食用，原味软糯微甜"
+      ]
+    },
+    {
+      "id": "rv4",
+      "name": "凉拌豆腐",
+      "meal_type": "午餐",
+      "meal_component": "素菜",
+      "ingredients": [
+        "豆腐",
+        "香菜",
+        "酱油(少量)"
+      ],
+      "description": "豆腐植物蛋白，凉拌清爽，夏季开胃",
+      "cooking_method": "凉拌",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [
+        "胃弱寒"
+      ],
+      "season_score": {
+        "春": 70,
+        "夏": 95,
+        "秋": 60,
+        "冬": 45
+      },
+      "tags": [
+        "夏季推荐",
+        "植物蛋白"
+      ],
+      "difficulty": "简单",
+      "time": "5分钟",
+      "nutrition": {
+        "calories": 110,
+        "protein": 8,
+        "fat": 5,
+        "carbs": 4,
+        "fiber": 1
+      },
+      "steps": [
+        "豆腐150g切小方块，放入开水焯烫1分钟捞出沥干",
+        "香菜2根洗净切碎",
+        "豆腐放入碗中，撒上香菜碎",
+        "淋1小勺酱油和几滴香油",
+        "轻轻拌匀（不要把豆腐搅碎），即可食用"
+      ]
+    },
+    {
+      "id": "rv5",
+      "name": "清炒西兰花",
+      "meal_type": "午餐",
+      "meal_component": "素菜",
+      "ingredients": [
+        "西兰花",
+        "蒜(少量)",
+        "姜"
+      ],
+      "description": "西兰花富含维C和膳食纤维，清炒保留营养",
+      "cooking_method": "清炒",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 70,
+        "秋": 80,
+        "冬": 65
+      },
+      "tags": [
+        "维生素",
+        "膳食纤维"
+      ],
+      "difficulty": "简单",
+      "time": "8分钟",
+      "nutrition": {
+        "calories": 90,
+        "protein": 4,
+        "fat": 4,
+        "carbs": 8,
+        "fiber": 3.5
+      },
+      "steps": [
+        "西兰花150g掰成小朵，清水浸泡5分钟洗净",
+        "蒜1瓣切片，姜2片",
+        "锅中加1小勺油，下蒜片和姜片爆香",
+        "放入西兰花大火翻炒2分钟",
+        "加少许盐，翻炒1分钟至西兰花变翠绿即可出锅"
+      ]
+    },
+    {
+      "id": "rv6",
+      "name": "蒜蓉蒸茄子",
+      "meal_type": "午餐",
+      "meal_component": "素菜",
+      "ingredients": [
+        "茄子",
+        "蒜(少量)",
+        "酱油(少量)"
+      ],
+      "description": "蒸茄子软糯，少量蒜蓉调味，低脂温和",
+      "cooking_method": "蒸",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 60,
+        "夏": 90,
+        "秋": 70,
+        "冬": 50
+      },
+      "tags": [
+        "夏季推荐",
+        "低脂"
+      ],
+      "difficulty": "简单",
+      "time": "15分钟",
+      "nutrition": {
+        "calories": 80,
+        "protein": 2,
+        "fat": 3,
+        "carbs": 10,
+        "fiber": 2.5
+      },
+      "steps": [
+        "茄子1根切长段，对半切开（皮朝下）",
+        "蒜2瓣切末备用",
+        "茄子放入蒸盘，蒸锅水开后大火蒸10分钟",
+        "出锅后在茄肉面上铺蒜蓉，淋1小勺酱油",
+        "回蒸锅再蒸2分钟让蒜味融入，即可食用"
+      ]
+    },
+    {
+      "id": "rv7",
+      "name": "炒白菜",
+      "meal_type": "午餐",
+      "meal_component": "素菜",
+      "ingredients": [
+        "白菜",
+        "姜"
+      ],
+      "description": "白菜温和百搭，清炒保留水分，养胃润肠",
+      "cooking_method": "清炒",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 60,
+        "秋": 85,
+        "冬": 90
+      },
+      "tags": [
+        "养胃",
+        "秋冬推荐"
+      ],
+      "difficulty": "简单",
+      "time": "8分钟",
+      "nutrition": {
+        "calories": 70,
+        "protein": 2,
+        "fat": 3,
+        "carbs": 6,
+        "fiber": 2
+      },
+      "steps": [
+        "白菜200g洗净切段，菜帮和菜叶分开放",
+        "姜2片切丝",
+        "锅中加1小勺油，下姜丝爆香",
+        "先下白菜帮翻炒1分钟，再下菜叶翻炒2分钟",
+        "加少许盐调味，白菜出水变软即可出锅"
+      ]
+    },
+    {
+      "id": "rv8",
+      "name": "胡萝卜炒木耳",
+      "meal_type": "午餐",
+      "meal_component": "素菜",
+      "ingredients": [
+        "胡萝卜",
+        "木耳",
+        "姜"
+      ],
+      "description": "胡萝卜补维A，木耳补铁，双色营养均衡",
+      "cooking_method": "清炒",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 65,
+        "秋": 85,
+        "冬": 80
+      },
+      "tags": [
+        "补铁",
+        "维生素"
+      ],
+      "difficulty": "简单",
+      "time": "10分钟",
+      "nutrition": {
+        "calories": 100,
+        "protein": 3,
+        "fat": 3,
+        "carbs": 12,
+        "fiber": 3
+      },
+      "steps": [
+        "木耳5g提前泡发洗净撕小朵，胡萝卜1根切薄片",
+        "姜2片切丝",
+        "锅中加1小勺油，下姜丝爆香",
+        "先下胡萝卜片翻炒2分钟至稍软",
+        "加入木耳翻炒2分钟，加少许盐调味出锅"
+      ]
+    },
+    {
+      "id": "rv9",
+      "name": "胡萝卜炖土豆",
+      "meal_type": "晚餐",
+      "meal_component": "素菜",
+      "ingredients": [
+        "胡萝卜",
+        "土豆",
+        "山药"
+      ],
+      "description": "根茎类温和炖煮，补气养胃，秋冬暖心菜",
+      "cooking_method": "炖煮",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 65,
+        "夏": 60,
+        "秋": 85,
+        "冬": 90
+      },
+      "tags": [
+        "养胃",
+        "根茎类"
+      ],
+      "difficulty": "简单",
+      "time": "25分钟",
+      "nutrition": {
+        "calories": 130,
+        "protein": 3.5,
+        "fat": 3,
+        "carbs": 25,
+        "fiber": 3.5
+      },
+      "steps": [
+        "胡萝卜1根切块，土豆1个切块，山药80g切段",
+        "锅中加1小勺油，下姜片2片爆香",
+        "放入胡萝卜和土豆翻炒2分钟",
+        "加300ml水大火烧开转小火炖15分钟",
+        "加入山药再炖8分钟至全部软烂，加少许盐调味"
+      ]
+    },
+    {
+      "id": "rv10",
+      "name": "红烧冬瓜",
+      "meal_type": "晚餐",
+      "meal_component": "素菜",
+      "ingredients": [
+        "冬瓜",
+        "酱油(少量)",
+        "姜"
+      ],
+      "description": "冬瓜利水消肿，红烧温和入味，祛湿好菜",
+      "cooking_method": "红烧",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 65,
+        "夏": 90,
+        "秋": 60,
+        "冬": 50
+      },
+      "tags": [
+        "祛湿",
+        "夏季推荐"
+      ],
+      "difficulty": "简单",
+      "time": "15分钟",
+      "nutrition": {
+        "calories": 70,
+        "protein": 1.5,
+        "fat": 3,
+        "carbs": 8,
+        "fiber": 2
+      },
+      "steps": [
+        "冬瓜200g去皮切厚片",
+        "姜2片切丝",
+        "锅中加1小勺油，下姜丝爆香，放入冬瓜翻炒2分钟",
+        "加1小勺酱油和200ml水，大火烧开转小火焖10分钟",
+        "冬瓜变透明入味，汁收浓即可出锅"
+      ]
+    },
+    {
+      "id": "rv11",
+      "name": "焖土豆胡萝卜",
+      "meal_type": "晚餐",
+      "meal_component": "素菜",
+      "ingredients": [
+        "土豆",
+        "胡萝卜",
+        "姜"
+      ],
+      "description": "根茎类温和焖煮，软烂易消化，养胃暖心",
+      "cooking_method": "焖煮",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 65,
+        "夏": 55,
+        "秋": 85,
+        "冬": 90
+      },
+      "tags": [
+        "养胃",
+        "易消化",
+        "秋冬推荐"
+      ],
+      "difficulty": "简单",
+      "time": "20分钟",
+      "nutrition": {
+        "calories": 130,
+        "protein": 2.5,
+        "fat": 3,
+        "carbs": 26,
+        "fiber": 3
+      },
+      "steps": [
+        "土豆1个切厚片，胡萝卜1根切滚刀块",
+        "锅中加1小勺油，下姜片2片",
+        "放入土豆和胡萝卜翻炒2分钟",
+        "加200ml水大火烧开转小火焖15分钟",
+        "食材软烂后加少许盐调味，汁收浓即可"
+      ]
+    },
+    {
+      "id": "rv12",
+      "name": "蒸南瓜配红枣",
+      "meal_type": "晚餐",
+      "meal_component": "素菜",
+      "ingredients": [
+        "南瓜",
+        "红枣"
+      ],
+      "description": "南瓜红枣同蒸，甜糯温补，秋冬晚餐养胃菜",
+      "cooking_method": "蒸",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 60,
+        "夏": 65,
+        "秋": 90,
+        "冬": 85
+      },
+      "tags": [
+        "温补",
+        "养胃"
+      ],
+      "difficulty": "简单",
+      "time": "15分钟",
+      "nutrition": {
+        "calories": 120,
+        "protein": 2,
+        "fat": 1,
+        "carbs": 24,
+        "fiber": 3
+      },
+      "steps": [
+        "南瓜200g去皮切块",
+        "红枣4颗去核",
+        "将南瓜块放入蒸盘，红枣铺在南瓜上",
+        "蒸锅水开后放入，大火蒸12分钟",
+        "南瓜软糯红枣甜香融为一体，出锅即可食用"
+      ]
+    },
+    {
+      "id": "rv13",
+      "name": "清炒莴笋",
+      "meal_type": "晚餐",
+      "meal_component": "素菜",
+      "ingredients": [
+        "莴笋",
+        "姜"
+      ],
+      "description": "莴笋清淡爽口，促进消化，春季时令菜",
+      "cooking_method": "清炒",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 90,
+        "夏": 70,
+        "秋": 60,
+        "冬": 50
+      },
+      "tags": [
+        "春季推荐",
+        "促消化"
+      ],
+      "difficulty": "简单",
+      "time": "8分钟",
+      "nutrition": {
+        "calories": 60,
+        "protein": 1.5,
+        "fat": 3,
+        "carbs": 5,
+        "fiber": 1.5
+      },
+      "steps": [
+        "莴笋1根去皮切薄片",
+        "姜2片切丝",
+        "锅中加1小勺油，下姜丝爆香",
+        "放入莴笋片大火翻炒2分钟",
+        "加少许盐调味，莴笋变翠绿微软即可出锅（保持脆嫩）"
+      ]
+    },
+    {
+      "id": "rv14",
+      "name": "炖白菜豆腐",
+      "meal_type": "晚餐",
+      "meal_component": "素菜",
+      "ingredients": [
+        "白菜",
+        "豆腐",
+        "姜"
+      ],
+      "description": "白菜炖豆腐，温润养胃，蛋白质补充佳选",
+      "cooking_method": "炖煮",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 55,
+        "秋": 85,
+        "冬": 90
+      },
+      "tags": [
+        "养胃",
+        "秋冬推荐"
+      ],
+      "difficulty": "简单",
+      "time": "15分钟",
+      "nutrition": {
+        "calories": 120,
+        "protein": 6,
+        "fat": 4,
+        "carbs": 8,
+        "fiber": 2.5
+      },
+      "steps": [
+        "白菜150g洗净切段，豆腐100g切小块",
+        "姜2片切丝",
+        "锅中加1小勺油，下姜丝爆香，放入白菜翻炒1分钟",
+        "加300ml水烧开，放入豆腐块小火炖10分钟",
+        "白菜软烂豆腐入味，加少许盐调味即可出锅"
+      ]
+    },
+    {
+      "id": "rv15",
+      "name": "蒸山药配枸杞",
+      "meal_type": "晚餐",
+      "meal_component": "素菜",
+      "ingredients": [
+        "山药",
+        "枸杞",
+        "红枣"
+      ],
+      "description": "蒸山药配枸杞红枣，健脾补肾，晚餐温补菜",
+      "cooking_method": "蒸",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 65,
+        "夏": 65,
+        "秋": 85,
+        "冬": 90
+      },
+      "tags": [
+        "健脾",
+        "温补"
+      ],
+      "difficulty": "简单",
+      "time": "20分钟",
+      "nutrition": {
+        "calories": 130,
+        "protein": 3.5,
+        "fat": 1,
+        "carbs": 28,
+        "fiber": 2.5
+      },
+      "steps": [
+        "山药150g去皮切段（戴手套），枸杞10粒洗净",
+        "红枣3颗去核",
+        "山药段放入蒸盘，撒上枸杞和红枣",
+        "蒸锅水开后放入，大火蒸15分钟",
+        "山药软糯，出锅可直接食用或蘸蜂蜜"
+      ]
+    },
+    {
+      "id": "rg1",
+      "name": "小米糙米饭",
+      "meal_type": "午餐",
+      "meal_component": "杂粮饭",
+      "ingredients": [
+        "小米",
+        "糙米",
+        "红豆"
+      ],
+      "description": "小米养胃、糙米补纤维、红豆补血，营养均衡",
+      "cooking_method": "煮饭",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 70,
+        "秋": 80,
+        "冬": 85
+      },
+      "tags": [
+        "养胃",
+        "杂粮"
+      ],
+      "difficulty": "简单",
+      "time": "40分钟",
+      "nutrition": {
+        "calories": 250,
+        "protein": 7,
+        "fat": 2,
+        "carbs": 50,
+        "fiber": 5
+      },
+      "steps": [
+        "红豆20g提前浸泡2小时，糙米30g提前浸泡1小时",
+        "小米30g淘洗干净",
+        "大米20g淘洗，与所有杂粮混合放入电饭煲",
+        "加水至刚好没过米面约1cm（杂粮吸水多可稍多加水）",
+        "按下煮饭键，40分钟后自动完成，焖5分钟再开盖"
+      ]
+    },
+    {
+      "id": "rg2",
+      "name": "红薯小米饭",
+      "meal_type": "午餐",
+      "meal_component": "杂粮饭",
+      "ingredients": [
+        "红薯",
+        "小米",
+        "大米"
+      ],
+      "description": "红薯甜糯配小米，温养脾胃，口感丰富",
+      "cooking_method": "煮饭",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 65,
+        "秋": 85,
+        "冬": 90
+      },
+      "tags": [
+        "养胃",
+        "温补"
+      ],
+      "difficulty": "简单",
+      "time": "35分钟",
+      "nutrition": {
+        "calories": 240,
+        "protein": 5,
+        "fat": 1.5,
+        "carbs": 52,
+        "fiber": 4
+      },
+      "steps": [
+        "红薯100g去皮切小块",
+        "小米30g和大米20g淘洗干净放入电饭煲",
+        "将红薯块铺在米上面",
+        "加水至没过米面约1.5cm",
+        "按下煮饭键35分钟，完成后焖5分钟再开盖"
+      ]
+    },
+    {
+      "id": "rg3",
+      "name": "薏米红豆饭",
+      "meal_type": "午餐",
+      "meal_component": "杂粮饭",
+      "ingredients": [
+        "薏米",
+        "红豆",
+        "大米"
+      ],
+      "description": "薏米祛湿红豆补血，夏季清爽杂粮饭",
+      "cooking_method": "煮饭",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [
+        "胃弱寒"
+      ],
+      "season_score": {
+        "春": 75,
+        "夏": 95,
+        "秋": 65,
+        "冬": 55
+      },
+      "tags": [
+        "祛湿",
+        "夏季推荐"
+      ],
+      "difficulty": "简单",
+      "time": "40分钟",
+      "nutrition": {
+        "calories": 240,
+        "protein": 6,
+        "fat": 2,
+        "carbs": 48,
+        "fiber": 4
+      },
+      "steps": [
+        "薏米20g和红豆20g提前浸泡2小时",
+        "大米30g淘洗干净",
+        "所有米混合放入电饭煲",
+        "加水至没过米面约1.5cm",
+        "按下煮饭键40分钟，完成后焖5分钟"
+      ]
+    },
+    {
+      "id": "rg4",
+      "name": "燕麦糙米饭",
+      "meal_type": "午餐",
+      "meal_component": "杂粮饭",
+      "ingredients": [
+        "燕麦片",
+        "糙米",
+        "大米"
+      ],
+      "description": "燕麦配糙米，高纤维饱腹，血糖稳定",
+      "cooking_method": "煮饭",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 70,
+        "秋": 80,
+        "冬": 80
+      },
+      "tags": [
+        "高纤维",
+        "血糖稳定"
+      ],
+      "difficulty": "简单",
+      "time": "35分钟",
+      "nutrition": {
+        "calories": 245,
+        "protein": 7,
+        "fat": 2,
+        "carbs": 48,
+        "fiber": 5
+      },
+      "steps": [
+        "糙米20g提前浸泡1小时",
+        "大米30g和燕麦片15g混合淘洗",
+        "加入泡好的糙米一起放入电饭煲",
+        "加水至没过米面约1.5cm",
+        "按下煮饭键35分钟，完成后焖5分钟再开盖"
+      ]
+    },
+    {
+      "id": "rg5",
+      "name": "小米红豆饭",
+      "meal_type": "午餐",
+      "meal_component": "杂粮饭",
+      "ingredients": [
+        "小米",
+        "红豆",
+        "大米"
+      ],
+      "description": "小米红豆同煮，养胃补血，经典杂粮搭配",
+      "cooking_method": "煮饭",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 75,
+        "夏": 70,
+        "秋": 80,
+        "冬": 85
+      },
+      "tags": [
+        "养胃",
+        "补血"
+      ],
+      "difficulty": "简单",
+      "time": "35分钟",
+      "nutrition": {
+        "calories": 235,
+        "protein": 6,
+        "fat": 2,
+        "carbs": 48,
+        "fiber": 3.5
+      },
+      "steps": [
+        "红豆15g提前浸泡2小时",
+        "小米25g和大米30g淘洗干净",
+        "所有米混合放入电饭煲",
+        "加水至没过米面约1.5cm",
+        "按下煮饭键35分钟，完成后焖5分钟再开盖"
+      ]
+    },
+    {
+      "id": "rg6",
+      "name": "山药红豆饭",
+      "meal_type": "晚餐",
+      "meal_component": "杂粮饭",
+      "ingredients": [
+        "山药",
+        "红豆",
+        "大米"
+      ],
+      "description": "山药健脾红豆补血，晚餐轻食好搭配",
+      "cooking_method": "煮饭",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 75,
+        "秋": 80,
+        "冬": 85
+      },
+      "tags": [
+        "健脾",
+        "补血",
+        "轻食"
+      ],
+      "difficulty": "简单",
+      "time": "35分钟",
+      "nutrition": {
+        "calories": 220,
+        "protein": 5,
+        "fat": 1.5,
+        "carbs": 46,
+        "fiber": 3.5
+      },
+      "steps": [
+        "红豆15g提前浸泡2小时",
+        "山药50g去皮切小块（戴手套）",
+        "大米30g淘洗，与红豆一起放入电饭煲",
+        "山药块铺在米上面，加水至没过米面约1.5cm",
+        "按下煮饭键35分钟，完成后焖5分钟"
+      ]
+    },
+    {
+      "id": "rg7",
+      "name": "南瓜小米饭",
+      "meal_type": "晚餐",
+      "meal_component": "杂粮饭",
+      "ingredients": [
+        "南瓜",
+        "小米",
+        "大米"
+      ],
+      "description": "南瓜配小米，甜香温养，养胃好饭",
+      "cooking_method": "煮饭",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 65,
+        "夏": 70,
+        "秋": 90,
+        "冬": 85
+      },
+      "tags": [
+        "养胃",
+        "秋季推荐"
+      ],
+      "difficulty": "简单",
+      "time": "30分钟",
+      "nutrition": {
+        "calories": 230,
+        "protein": 4,
+        "fat": 1.5,
+        "carbs": 48,
+        "fiber": 3.5
+      },
+      "steps": [
+        "南瓜80g去皮切小块",
+        "小米20g和大米30g淘洗干净放入电饭煲",
+        "南瓜块铺在米上面",
+        "加水至没过米面约1.5cm",
+        "按下煮饭键30分钟，完成后焖5分钟再开盖"
+      ]
+    },
+    {
+      "id": "rg8",
+      "name": "黑米糙米饭",
+      "meal_type": "晚餐",
+      "meal_component": "杂粮饭",
+      "ingredients": [
+        "黑米",
+        "糙米",
+        "大米"
+      ],
+      "description": "黑米补血养肾，糙米补纤维，营养深沉",
+      "cooking_method": "煮饭",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 65,
+        "秋": 80,
+        "冬": 85
+      },
+      "tags": [
+        "补血",
+        "养肾"
+      ],
+      "difficulty": "简单",
+      "time": "40分钟",
+      "nutrition": {
+        "calories": 230,
+        "protein": 6,
+        "fat": 2,
+        "carbs": 46,
+        "fiber": 4
+      },
+      "steps": [
+        "黑米20g和糙米15g提前浸泡2小时",
+        "大米25g淘洗",
+        "所有米混合放入电饭煲",
+        "加水至没过米面约2cm（黑米糙米需多加水）",
+        "按下煮饭键40分钟，完成后焖10分钟再开盖"
+      ]
+    },
+    {
+      "id": "rg9",
+      "name": "红薯燕麦饭",
+      "meal_type": "晚餐",
+      "meal_component": "杂粮饭",
+      "ingredients": [
+        "红薯",
+        "燕麦片",
+        "大米"
+      ],
+      "description": "红薯燕麦搭配，高纤维轻食，秋冬温暖",
+      "cooking_method": "煮饭",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 60,
+        "夏": 55,
+        "秋": 85,
+        "冬": 90
+      },
+      "tags": [
+        "高纤维",
+        "秋冬推荐"
+      ],
+      "difficulty": "简单",
+      "time": "30分钟",
+      "nutrition": {
+        "calories": 225,
+        "protein": 5,
+        "fat": 1.5,
+        "carbs": 48,
+        "fiber": 5
+      },
+      "steps": [
+        "红薯80g去皮切小块",
+        "大米30g和燕麦片10g混合放入电饭煲",
+        "红薯块铺在米上面",
+        "加水至没过米面约1.5cm",
+        "按下煮饭键30分钟，完成后焖5分钟再开盖"
+      ]
+    },
+    {
+      "id": "rg10",
+      "name": "小米山药饭",
+      "meal_type": "晚餐",
+      "meal_component": "杂粮饭",
+      "ingredients": [
+        "小米",
+        "山药",
+        "大米"
+      ],
+      "description": "小米山药同煮，健脾养胃双重功效",
+      "cooking_method": "煮饭",
+      "suitable_for": [
+        "胃弱",
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "season_score": {
+        "春": 70,
+        "夏": 70,
+        "秋": 80,
+        "冬": 85
+      },
+      "tags": [
+        "健脾",
+        "养胃"
+      ],
+      "difficulty": "简单",
+      "time": "35分钟",
+      "nutrition": {
+        "calories": 220,
+        "protein": 5,
+        "fat": 1.5,
+        "carbs": 46,
+        "fiber": 3
+      },
+      "steps": [
+        "山药50g去皮切小块（戴手套）",
+        "小米20g和大米30g淘洗放入电饭煲",
+        "山药块铺在米上面",
+        "加水至没过米面约1.5cm",
+        "按下煮饭键35分钟，完成后焖5分钟再开盖"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "name": "散步",
+      "suitable_for": [
+        "甲亢",
+        "胃弱",
+        "通用"
+      ],
+      "avoid_for": [],
+      "duration": "20-30分钟",
+      "intensity": "轻",
+      "description": "温和有氧运动，调节心情，促进消化",
+      "benefits": "改善心肺功能，舒缓焦虑，促进胃肠蠕动",
+      "tips": "甲亢者避免过快步伐，饭后30分钟再开始",
+      "season_score": {
+        "春": 85,
+        "夏": 75,
+        "秋": 90,
+        "冬": 70
+      },
+      "time_of_day": "饭后"
+    },
+    {
+      "id": "e2",
+      "name": "太极拳",
+      "suitable_for": [
+        "甲亢",
+        "胃弱",
+        "通用"
+      ],
+      "avoid_for": [],
+      "duration": "20-40分钟",
+      "intensity": "轻",
+      "description": "传统养生功法，身心调和，气息平稳",
+      "benefits": "降低心率，稳定情绪，增强平衡能力",
+      "tips": "甲亢患者尤为推荐，有助于调节交感神经兴奋",
+      "season_score": {
+        "春": 80,
+        "夏": 75,
+        "秋": 85,
+        "冬": 80
+      },
+      "time_of_day": "早晨"
+    },
+    {
+      "id": "e3",
+      "name": "呼吸训练",
+      "suitable_for": [
+        "甲亢",
+        "通用"
+      ],
+      "avoid_for": [],
+      "duration": "10-15分钟",
+      "intensity": "轻",
+      "description": "腹式深呼吸，调节自主神经平衡",
+      "benefits": "缓解甲亢心悸焦虑，降低交感神经兴奋",
+      "tips": "坐姿或卧姿均可，吸气4秒-屏息4秒-呼气6秒",
+      "season_score": {
+        "春": 80,
+        "夏": 80,
+        "秋": 80,
+        "冬": 80
+      },
+      "time_of_day": "随时"
+    },
+    {
+      "id": "e4",
+      "name": "饭后慢走",
+      "suitable_for": [
+        "胃弱",
+        "通用"
+      ],
+      "avoid_for": [],
+      "duration": "15-20分钟",
+      "intensity": "轻",
+      "description": "饭后缓步而行，帮助消化吸收",
+      "benefits": "促进胃肠蠕动，减轻饭后腹胀感",
+      "tips": "速度宜慢，不要急走，饭后15分钟再开始",
+      "season_score": {
+        "春": 85,
+        "夏": 70,
+        "秋": 85,
+        "冬": 70
+      },
+      "time_of_day": "饭后"
+    },
+    {
+      "id": "e5",
+      "name": "轻柔拉伸",
+      "suitable_for": [
+        "甲亢",
+        "胃弱",
+        "通用"
+      ],
+      "avoid_for": [],
+      "duration": "10-15分钟",
+      "intensity": "轻",
+      "description": "温和全身拉伸，放松肌肉，舒缓紧张",
+      "benefits": "改善柔韧性，缓解肩颈僵硬，促进血液循环",
+      "tips": "动作缓慢柔和，不要过度用力，呼吸配合动作",
+      "season_score": {
+        "春": 80,
+        "夏": 80,
+        "秋": 80,
+        "冬": 75
+      },
+      "time_of_day": "早晨"
+    },
+    {
+      "id": "e6",
+      "name": "腹部放松按摩",
+      "suitable_for": [
+        "胃弱",
+        "通用"
+      ],
+      "avoid_for": [
+        "甲亢急性期"
+      ],
+      "duration": "10-15分钟",
+      "intensity": "轻",
+      "description": "顺时针揉腹，帮助胃肠蠕动和排气",
+      "benefits": "缓解胃胀不适，促进消化，温暖脾胃",
+      "tips": "顺时针方向，力度轻柔，饭后1小时进行",
+      "season_score": {
+        "春": 75,
+        "夏": 75,
+        "秋": 80,
+        "冬": 85
+      },
+      "time_of_day": "饭后"
+    },
+    {
+      "id": "e7",
+      "name": "八段锦",
+      "suitable_for": [
+        "甲亢",
+        "胃弱",
+        "通用"
+      ],
+      "avoid_for": [],
+      "duration": "15-20分钟",
+      "intensity": "轻",
+      "description": "传统养生导引术，八个动作调理五脏",
+      "benefits": "调和气血，增强内脏功能，改善睡眠",
+      "tips": "动作舒缓连贯，配合呼吸，贵在坚持",
+      "season_score": {
+        "春": 80,
+        "夏": 75,
+        "秋": 85,
+        "冬": 80
+      },
+      "time_of_day": "早晨"
+    }
+  ],
+  "wellnessTips": [
+    "早睡早起，顺应天时，是最好的养生。",
+    "饭吃七分饱，胃自然就好。",
+    "心情舒畅，百病不生。每天找点让自己开心的事。",
+    "温水养人，冰饮伤胃。习惯了温饮，身体会感谢你。",
+    "走路是最好的运动，不花钱不求人。",
+    "春养肝、夏养心、秋养肺、冬养肾——跟着季节走。",
+    "粥养胃，汤补身，简简单单就是好。",
+    "少盐少油少糖，清淡饮食是长寿之道。",
+    "饭后百步走，活到九十九——但记得慢走哦。",
+    "别生气，别着急。心平气和，身体自然安稳。",
+    "晨起一杯温水，唤醒脾胃，润泽全身。",
+    "寒从脚起，保暖先暖脚。",
+    "甲亢朋友记住：少激动，多平和，心率稳才心安。",
+    "胃弱朋友记住：细嚼慢咽，温热饮食，你的胃会慢慢变好。",
+    "规律作息比任何保健品都有效。"
+  ],
+  "hyperthyroidismAvoid": [
+    "海带",
+    "紫菜",
+    "虾皮",
+    "浓茶",
+    "咖啡",
+    "辣椒",
+    "酒精",
+    "高碘盐",
+    "海鱼(高碘)"
+  ],
+  "stomachWeakAvoid": [
+    "生冷食物",
+    "辛辣调料",
+    "油腻炸物",
+    "冰饮",
+    "过量粗纤维",
+    "过酸食物"
+  ],
+  "updatedAt": "2026-07-01T02:02:25.100Z",
+  "version": "1.0"
+}
